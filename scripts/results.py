@@ -573,36 +573,17 @@ if __name__ == "__main__":
     print(f"Kept {len(df_article)} Articles with narrative character roles")
 
     # %% Plot top role trends overtime
-    # figure_export = Path(ROOT) / "figures/role_trends.png"
-    # plot_top_roles_trends(df_article, df_article, top_n=14,
-    #                       show_total_line=False, figure_export=figure_export,
-    #                       add_stats_annotations=False)
+    figure_export = Path(ROOT) / "figures/role_trends.png"
+    plot_top_roles_trends(df_article, df_article, top_n=14,
+                          show_total_line=False, figure_export=figure_export,
+                          add_stats_annotations=False)
 
-    # figure_export = Path(ROOT) / "figures/role_trends_detailed.png"
-    # plot_top_roles_trends(df_article, df_article, top_n=14,
-    #                       show_total_line=False, figure_export=figure_export,
-    #                       add_stats_annotations=True)
+    figure_export = Path(ROOT) / "figures/role_trends_detailed.png"
+    plot_top_roles_trends(df_article, df_article, top_n=14,
+                          show_total_line=False, figure_export=figure_export,
+                          add_stats_annotations=True)
 
-    # %% Create role trend GIF without annotation
-
-    make_roles_trend_gif(
-        df_article,       # output
-        df_article,       # output_clean (or the correct clean df)
-        gif_path="roles_animation.gif",
-        fps=1,
-        add_stats_annotations=False,
-        show_total_line=False,
-    )
-    # %% Create role trend GIF with annotation
-
-    make_roles_trend_gif(
-        df_article,       # output
-        df_article,       # output_clean (or the correct clean df)
-        gif_path="roles_animation_annotated.gif",
-        fps=1,
-        add_stats_annotations=True,
-        show_total_line=False,
-    )
+    
 
     # %% Plot comparative roles with survey data
 
@@ -1298,15 +1279,15 @@ if __name__ == "__main__":
         plt.show()
         plt.close(fig)
 
-   # %%
-   def plot_single_role_trend(
-        output_clean,
-        role="hero",
-        top_n=12,
-        flood_date="2023-05-01",
-        show_total_line=True,
-        figure_export=None
-    ):
+# %%
+def plot_single_role_trend(
+    output_clean,
+    role="hero",
+    top_n=12,
+    flood_date="2023-05-01",
+    show_total_line=True,
+    figure_export=None
+):
         """
         Plot a single narrative role (hero, villain, or victim).
         Matches styling of plot_top_roles_trends().
@@ -1494,15 +1475,15 @@ if __name__ == "__main__":
 
         plt.show()
 
-# %%
-    for role in ['hero', 'villain', 'victim']:
-        if role == 'hero':
-            top_n = 7
-        elif role == 'villain':
-            top_n = 3
-        else:
-            top_n = 5
-        plot_single_role_trend(df_article, role=role, top_n=top_n, figure_export= Path(ROOT) / f"figures/{role}_trend.png", show_total_line=False)
+
+for role in ['hero', 'villain', 'victim']:
+    if role == 'hero':
+        top_n = 7
+    elif role == 'villain':
+        top_n = 3
+    else:
+        top_n = 5
+    plot_single_role_trend(df_article, role=role, top_n=top_n, figure_export= Path(ROOT) / f"figures/{role}_trend.png", show_total_line=False)
+
 
 # %%
-#
