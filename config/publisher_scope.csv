@@ -1,0 +1,407 @@
+publisher,publisher_category,source_url,rationale,articles
+ansa,national,https://www.ansa.it/ansa_verified/info/chi_siamo.html,Nationwide agency network; international operations also exist,3938
+il resto del carlino,regional,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title among local newspapers.",2975
+la nazione,regional,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title among local newspapers.",866
+il giorno,regional,https://www.monrif.it/societa-e-investimenti/editoria-e-pubblicita/,Primary market Lombardy,394
+corriere della sera,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",355
+italiaoggi,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",186
+la gazzetta dello sport,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",73
+sda - servizio di base in italiano,unclassified,https://www.bakom.admin.ch/it/sostegno-alle-agenzie-di-stampa,Swiss news agency Italian-language service; outside Italian national/subnational comparison.,71
+sky tg24,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=22,AGCOM section 2.6 tracks nationwide all-news television channels; TGCOM interpreted as TGCOM24.,59
+mf,national,https://www.classeditori.it/prodotti/quotidiani,Publisher identifies MF/Milano Finanza as national financial newspaper.,42
+regione emilia romagna,unclassified,,"Institutional, party, or official communications source; not coded as independent news outlet under this rule. Identity/scope not independently reviewed here.",40
+corriere,unclassified,https://www.rcsmediagroup.it/en/comunicati-corporate/press-release-agreement-rcs-google-news-showcase-2496,Possible Corriere della Sera alias; raw label alone insufficient to establish identity. Verify Google News URL before assignment.,36
+bolognatoday,regional,https://www.engage.it/media-industry/citynews-raggiunge-quota-53-testate-territoriali-con-ferraratoday.aspx,2022 industry report quoting Citynews CEO identifies separate city editions in Emilia-Romagna.,36
+meteoweb,national,https://www.meteoweb.eu/chi-siamo/,Publisher describes its scientific news outlet as nationally recognised; nationwide scope inferred.,35
+protezione civile emilia romagna,unclassified,,"Institutional, party, or official communications source; not coded as independent news outlet under this rule. Identity/scope not independently reviewed here.",34
+photoshot,unclassified,https://uk.linkedin.com/company/photoshot,International photography agency; not comparable domestic news outlet.,33
+fanpage,national,https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024/italy,Reuters Institute 2024 Italy report identifies Fanpage as leading nationwide online news brand.,31
+euronews - versione italiana,unclassified,https://www.euronews.com/about,International broadcaster Italian-language edition; not Italian national versus subnational outlet.,30
+forlìtoday,regional,https://www.engage.it/media-industry/citynews-raggiunge-quota-53-testate-territoriali-con-ferraratoday.aspx,2022 industry report quoting Citynews CEO identifies separate city editions in Emilia-Romagna.,29
+san marino rtv,unclassified,https://www.ebu.ch/about/members?type=active,Broadcaster based in and serving San Marino; outside Italian domestic classification.,28
+ravennanotizie.it,regional,https://www.regione.emilia-romagna.it/comunicazione/piano-di-comunicazione/piano_comunicazione_2024_web-1.pdf/@@download/file/piano_comunicazione_2024_WEb%201.pdf,"Regional government 2024 communication plan, printed pp.30–33, identifies this outlet in regional local media maps.",27
+open,national,https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024/italy,"Reuters Institute 2024 Italy report identifies this general-interest digital-native outlet in Italian national media market; scope inferred, not an AGCOM explicit label.",27
+il fatto quotidiano,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",23
+il sole 24 ore,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",22
+la voce d'italia,unclassified,,Not yet independently verified; no scope assigned.,21
+la repubblica,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",20
+ravennatoday,regional,https://www.engage.it/media-industry/citynews-raggiunge-quota-53-testate-territoriali-con-ferraratoday.aspx,2022 industry report quoting Citynews CEO identifies separate city editions in Emilia-Romagna.,20
+il post,national,https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024/italy,"Reuters Institute 2024 Italy report identifies this general-interest digital-native outlet in Italian national media market; scope inferred, not an AGCOM explicit label.",19
+wired italia,national,https://www.wired.it/info/chi-siamo/,"Italian edition of international technology publication, not region-specific; scope inferred.",19
+ilmeteo,national,https://www.ilmeteo.it/business/chisiamo,Publisher describes nationwide Italian meteorological information platform; scope inferred.,16
+teleromagna.it,regional,https://www.regione.emilia-romagna.it/comunicazione/piano-di-comunicazione/piano_comunicazione_2024_web-1.pdf/@@download/file/piano_comunicazione_2024_WEb%201.pdf,"Regional government 2024 communication plan, printed pp.30–33, identifies this outlet in regional local media maps.",16
+marketing oggi,unclassified,,Not yet independently verified; no scope assigned.,15
+ilgiornale.it,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",15
+ftaonline,unclassified,,Not yet independently verified; no scope assigned.,15
+milano finanza,national,https://www.classeditori.it/prodotti/quotidiani,Publisher identifies MF/Milano Finanza as national financial newspaper.,14
+la stampa,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",13
+italiaoggi7,unclassified,,Not yet independently verified; no scope assigned.,12
+riminitoday,regional,https://www.engage.it/media-industry/citynews-raggiunge-quota-53-testate-territoriali-con-ferraratoday.aspx,2022 industry report quoting Citynews CEO identifies separate city editions in Emilia-Romagna.,12
+geopop,unclassified,,Not yet independently verified; no scope assigned.,11
+greenreport: economia ecologica e sviluppo sostenibile,national,https://www.greenreport.it/chi-siamo,Publisher describes Italian ecological online daily in April 2024; nationwide thematic scope inferred.,11
+agronotizie,unclassified,,Not yet independently verified; no scope assigned.,10
+tgcom,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=22,AGCOM section 2.6 tracks nationwide all-news television channels; TGCOM interpreted as TGCOM24.,10
+corriere romagna,regional,https://www.regione.emilia-romagna.it/comunicazione/piano-di-comunicazione/piano_comunicazione_2024_web-1.pdf/@@download/file/piano_comunicazione_2024_WEb%201.pdf,"Regional government 2024 communication plan, printed pp.30–33, identifies this outlet in regional local media maps.",9
+ravenna e dintorni,regional,https://www.reclam.ra.it/ravenna-e-dintorni/,Publisher identifies weekly as serving Ravenna province.,9
+ilmessaggero.it,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",9
+today,national,https://www.ansa.it/sito/notizie/politica/2024/10/09/citynews-apre-in-sardegna-sedi-a-cagliari-e-sassari_ab346318-a985-4d9f-8052-fbd3f17c4fbc.html,ANSA 2024 explicitly identifies Today.it as national edition of Citynews.,9
+avvenire,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",9
+3bmeteo,unclassified,,Not yet independently verified; no scope assigned.,8
+ingenio-web.it,unclassified,,Not yet independently verified; no scope assigned.,8
+settesere,regional,https://www.regione.emilia-romagna.it/comunicazione/piano-di-comunicazione/piano_comunicazione_2024_web-1.pdf/@@download/file/piano_comunicazione_2024_WEb%201.pdf,"Regional government 2024 communication plan, printed pp.30–33, identifies this outlet in regional local media maps.",8
+eunews,unclassified,,Not yet independently verified; no scope assigned.,8
+terra è vita,unclassified,,Not yet independently verified; no scope assigned.,8
+24emilia,regional,https://it.linkedin.com/company/nfn-srl-24emilia,"Publisher profile identifies online paper serving Bologna, Modena, Reggio Emilia and Parma provinces.",8
+alliance news italian service is,unclassified,,Not yet independently verified; no scope assigned.,8
+sestopotere,unclassified,,Not yet independently verified; no scope assigned.,7
+dire,unclassified,,Not yet independently verified; no scope assigned.,7
+quifinanza,unclassified,,Not yet independently verified; no scope assigned.,7
+quotidiano nazionale,national,https://www.monrif.it/societa-e-investimenti/editoria-e-pubblicita/,Common national news section of three regional titles,6
+fiscooggi,unclassified,,"Institutional, party, or official communications source; not coded as independent news outlet under this rule. Identity/scope not independently reviewed here.",6
+ilmattino.it,unclassified,,Not yet independently verified; no scope assigned.,6
+citywire.it,unclassified,,Not yet independently verified; no scope assigned.,6
+corriere cesenate,regional,https://www.corrierecesenate.it/chi-siamo/,"Publisher identifies diocesan weekly with editions in Cesena, Faenza and Ravenna since 2021.",6
+meteo.it,national,https://www.meteo.it/chi-siamo,Mediaset nationwide multimedia meteorological information service; scope inferred.,6
+arpae emilia-romagna,unclassified,,"Institutional, party, or official communications source; not coded as independent news outlet under this rule. Identity/scope not independently reviewed here.",6
+secolo d'italia,unclassified,,Not yet independently verified; no scope assigned.,6
+regione.emilia-romagna.it,unclassified,,"Institutional, party, or official communications source; not coded as independent news outlet under this rule. Identity/scope not independently reviewed here.",6
+italia oggi,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",6
+partito democratico,unclassified,,"Institutional, party, or official communications source; not coded as independent news outlet under this rule. Identity/scope not independently reviewed here.",5
+fiscoetasse,unclassified,,Not yet independently verified; no scope assigned.,5
+panorama,unclassified,,Not yet independently verified; no scope assigned.,5
+lentepubblica,unclassified,,Not yet independently verified; no scope assigned.,5
+parstoday (italian),unclassified,,Not yet independently verified; no scope assigned.,5
+regione emilia-romagna — ambiente,unclassified,,"Institutional, party, or official communications source; not coded as independent news outlet under this rule. Identity/scope not independently reviewed here.",5
+greenme,unclassified,,Not yet independently verified; no scope assigned.,5
+il tempo,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",4
+ilgazzettino,regional,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title among local newspapers.",4
+il manifesto,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",4
+vanity fair italia,unclassified,,Not yet independently verified; no scope assigned.,4
+la svolta,unclassified,,Not yet independently verified; no scope assigned.,4
+federfarma,unclassified,,Not yet independently verified; no scope assigned.,4
+risveglio duemila,unclassified,,Not yet independently verified; no scope assigned.,4
+consulenti del lavoro,unclassified,,Not yet independently verified; no scope assigned.,4
+confartigianato imprese bologna metropolitana,unclassified,,Not yet independently verified; no scope assigned.,4
+idealista.it/news,unclassified,,Not yet independently verified; no scope assigned.,4
+cesenatoday,regional,https://www.engage.it/media-industry/citynews-raggiunge-quota-53-testate-territoriali-con-ferraratoday.aspx,2022 industry report quoting Citynews CEO identifies separate city editions in Emilia-Romagna.,4
+repubblica tv,unclassified,,Not yet independently verified; no scope assigned.,4
+regione emilia-romagna salute,unclassified,,"Institutional, party, or official communications source; not coded as independent news outlet under this rule. Identity/scope not independently reviewed here.",4
+collettiva,unclassified,,Not yet independently verified; no scope assigned.,4
+famiglia cristiana,unclassified,,Not yet independently verified; no scope assigned.,3
+modenatoday,regional,https://www.engage.it/media-industry/citynews-raggiunge-quota-53-testate-territoriali-con-ferraratoday.aspx,2022 industry report quoting Citynews CEO identifies separate city editions in Emilia-Romagna.,3
+lifegate,unclassified,,Not yet independently verified; no scope assigned.,3
+save the children italia,unclassified,,Not yet independently verified; no scope assigned.,3
+vita,unclassified,,Not yet independently verified; no scope assigned.,3
+altreconomia,unclassified,,Not yet independently verified; no scope assigned.,3
+vigilfuoco.tv,unclassified,,Not yet independently verified; no scope assigned.,3
+food,unclassified,,Not yet independently verified; no scope assigned.,3
+altarimini,unclassified,,Not yet independently verified; no scope assigned.,3
+finestre sull'arte,unclassified,,Not yet independently verified; no scope assigned.,3
+fnsi,unclassified,,Not yet independently verified; no scope assigned.,3
+sky sport,unclassified,,Not yet independently verified; no scope assigned.,3
+croce rossa italiana,unclassified,,Not yet independently verified; no scope assigned.,3
+confartigianato ravenna,unclassified,,Not yet independently verified; no scope assigned.,3
+corriereadriatico.it,unclassified,,Not yet independently verified; no scope assigned.,3
+il foglio,unclassified,,Not yet independently verified; no scope assigned.,3
+la gazzetta del mezzogiorno,unclassified,,Not yet independently verified; no scope assigned.,3
+tv sorrisi e canzoni,unclassified,,Not yet independently verified; no scope assigned.,3
+unibomagazine,unclassified,,Not yet independently verified; no scope assigned.,3
+lavori pubblici,unclassified,,Not yet independently verified; no scope assigned.,3
+ordine degli psicologi dell'emilia-romagna,unclassified,,Not yet independently verified; no scope assigned.,3
+pensioni oggi,unclassified,,Not yet independently verified; no scope assigned.,3
+confagricoltura,unclassified,,Not yet independently verified; no scope assigned.,3
+partita iva,unclassified,,Not yet independently verified; no scope assigned.,3
+varesenews.it,unclassified,,Not yet independently verified; no scope assigned.,3
+"commercialista telematico | software fiscali, ebook, formulari e videoconferenze accreditate",unclassified,,Not yet independently verified; no scope assigned.,3
+internazionale,unclassified,,Not yet independently verified; no scope assigned.,3
+giornale della protezione civile,unclassified,,Not yet independently verified; no scope assigned.,2
+pagella politica,unclassified,,Not yet independently verified; no scope assigned.,2
+l'informatore vigevanese,unclassified,,Not yet independently verified; no scope assigned.,2
+genovatoday,unclassified,,Not yet independently verified; no scope assigned.,2
+mffashion,unclassified,,Not yet independently verified; no scope assigned.,2
+leggo.it,unclassified,,Not yet independently verified; no scope assigned.,2
+hdblog,unclassified,,Not yet independently verified; no scope assigned.,2
+informatore agrario,unclassified,,Not yet independently verified; no scope assigned.,2
+protezione civile,unclassified,,Not yet independently verified; no scope assigned.,2
+la stampa finanza,unclassified,,Not yet independently verified; no scope assigned.,2
+lavoro e diritti,unclassified,,Not yet independently verified; no scope assigned.,2
+moto.it,unclassified,,Not yet independently verified; no scope assigned.,2
+lecconotizie,unclassified,,Not yet independently verified; no scope assigned.,2
+legambiente,unclassified,,Not yet independently verified; no scope assigned.,2
+lo scarpone,unclassified,,Not yet independently verified; no scope assigned.,2
+radio città fujiko,unclassified,,Not yet independently verified; no scope assigned.,2
+il dolomiti,unclassified,,Not yet independently verified; no scope assigned.,2
+nove da firenze,unclassified,,Not yet independently verified; no scope assigned.,2
+parmatoday,regional,https://www.engage.it/media-industry/citynews-raggiunge-quota-53-testate-territoriali-con-ferraratoday.aspx,2022 industry report quoting Citynews CEO identifies separate city editions in Emilia-Romagna.,2
+roma capitale,unclassified,,Not yet independently verified; no scope assigned.,2
+ministero della cultura,unclassified,,Not yet independently verified; no scope assigned.,2
+veronasera,unclassified,,Not yet independently verified; no scope assigned.,2
+servizio informazione religiosa,unclassified,,Not yet independently verified; no scope assigned.,2
+tg poste,unclassified,,Not yet independently verified; no scope assigned.,2
+sicurauto,unclassified,,Not yet independently verified; no scope assigned.,2
+anci piemonte,unclassified,,Not yet independently verified; no scope assigned.,2
+euractiv italia,unclassified,,Not yet independently verified; no scope assigned.,2
+enpam,unclassified,,Not yet independently verified; no scope assigned.,2
+corriere tv,unclassified,,Not yet independently verified; no scope assigned.,2
+ansamed - italian,unclassified,,Not yet independently verified; no scope assigned.,2
+elle,unclassified,,Not yet independently verified; no scope assigned.,2
+cna forlì-cesena,unclassified,,Not yet independently verified; no scope assigned.,2
+start magazine,unclassified,,Not yet independently verified; no scope assigned.,2
+cronacacomune,unclassified,,Not yet independently verified; no scope assigned.,2
+tasse-fisco.com,unclassified,,Not yet independently verified; no scope assigned.,2
+dissapore,unclassified,,Not yet independently verified; no scope assigned.,2
+tecnica della scuola,unclassified,,Not yet independently verified; no scope assigned.,2
+scuola regione emilia romagna,unclassified,,Not yet independently verified; no scope assigned.,2
+facta,unclassified,,Not yet independently verified; no scope assigned.,2
+focus,unclassified,,Not yet independently verified; no scope assigned.,2
+formulapassion,unclassified,,Not yet independently verified; no scope assigned.,2
+forbes italia,unclassified,,Not yet independently verified; no scope assigned.,2
+mobilità - regione emilia romagna,unclassified,,Not yet independently verified; no scope assigned.,2
+comune di cervia,unclassified,,Not yet independently verified; no scope assigned.,2
+comune di livorno,unclassified,,Not yet independently verified; no scope assigned.,2
+comune di lugo,unclassified,,Not yet independently verified; no scope assigned.,2
+winenews,unclassified,,Not yet independently verified; no scope assigned.,2
+wwf italia,unclassified,,Not yet independently verified; no scope assigned.,2
+comune di ravenna,unclassified,,Not yet independently verified; no scope assigned.,2
+comunione e liberazione,unclassified,,Not yet independently verified; no scope assigned.,2
+forlinotizie.net,unclassified,,Not yet independently verified; no scope assigned.,2
+tvprato,unclassified,,Not yet independently verified; no scope assigned.,1
+osservatorio malattie rare,unclassified,,Not yet independently verified; no scope assigned.,1
+udinetoday,unclassified,,Not yet independently verified; no scope assigned.,1
+tuttosport,national,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title as national; obvious spelling/domain variants retain title scope.",1
+nuvola tv,unclassified,,Not yet independently verified; no scope assigned.,1
+ohga!,unclassified,,Not yet independently verified; no scope assigned.,1
+trieste news,unclassified,,Not yet independently verified; no scope assigned.,1
+toscana notizie,unclassified,,Not yet independently verified; no scope assigned.,1
+tuttointermediari,unclassified,,Not yet independently verified; no scope assigned.,1
+oltrepolombardo,unclassified,,Not yet independently verified; no scope assigned.,1
+onuitalia,unclassified,,Not yet independently verified; no scope assigned.,1
+toscanaoggi,unclassified,,Not yet independently verified; no scope assigned.,1
+tuscia web,unclassified,,Not yet independently verified; no scope assigned.,1
+nurse24,unclassified,,Not yet independently verified; no scope assigned.,1
+triesteprima,unclassified,,Not yet independently verified; no scope assigned.,1
+ufficio stampa,unclassified,,Not yet independently verified; no scope assigned.,1
+valleditrianews,unclassified,,Not yet independently verified; no scope assigned.,1
+nuovo sindacato di polizia - nuovo sindacato di polizia,unclassified,,Not yet independently verified; no scope assigned.,1
+nt+ fisco,unclassified,,Not yet independently verified; no scope assigned.,1
+zero.eu,unclassified,,Not yet independently verified; no scope assigned.,1
+volere la luna,unclassified,,Not yet independently verified; no scope assigned.,1
+vogue italia,unclassified,,Not yet independently verified; no scope assigned.,1
+montecarlonews.it,unclassified,,Not yet independently verified; no scope assigned.,1
+virgilio notizie,unclassified,,Not yet independently verified; no scope assigned.,1
+virgilio,unclassified,,Not yet independently verified; no scope assigned.,1
+motociclismo.it,unclassified,,Not yet independently verified; no scope assigned.,1
+vigili del fuoco,unclassified,,Not yet independently verified; no scope assigned.,1
+motor valley,unclassified,,Not yet independently verified; no scope assigned.,1
+motorbox,unclassified,,Not yet independently verified; no scope assigned.,1
+movieplayer,unclassified,,Not yet independently verified; no scope assigned.,1
+movimento 5 stelle,unclassified,,Not yet independently verified; no scope assigned.,1
+national geographic italia,unclassified,,Not yet independently verified; no scope assigned.,1
+noi notizie,unclassified,,Not yet independently verified; no scope assigned.,1
+veneziatoday,unclassified,,Not yet independently verified; no scope assigned.,1
+vatican news - italiano,unclassified,,Not yet independently verified; no scope assigned.,1
+notiziediprato,unclassified,,Not yet independently verified; no scope assigned.,1
+vaielettrico,unclassified,,Not yet independently verified; no scope assigned.,1
+nt+ diritto,unclassified,,Not yet independently verified; no scope assigned.,1
+upday it,unclassified,,Not yet independently verified; no scope assigned.,1
+unpli nazionale,unclassified,,Not yet independently verified; no scope assigned.,1
+padovaoggi,unclassified,,Not yet independently verified; no scope assigned.,1
+risoitaliano.eu,unclassified,,Not yet independently verified; no scope assigned.,1
+paese italia press,unclassified,,Not yet independently verified; no scope assigned.,1
+toscana media news,unclassified,,Not yet independently verified; no scope assigned.,1
+quotidianodipuglia.it,unclassified,,Not yet independently verified; no scope assigned.,1
+sociologicamente.it,unclassified,,Not yet independently verified; no scope assigned.,1
+radio 105,unclassified,,Not yet independently verified; no scope assigned.,1
+sindacato autonomo di polizia,unclassified,,Not yet independently verified; no scope assigned.,1
+radio colonna,unclassified,,Not yet independently verified; no scope assigned.,1
+simplybiz - dedicato a chi opera nel mondo del credito,unclassified,,Not yet independently verified; no scope assigned.,1
+radio popolare,unclassified,,Not yet independently verified; no scope assigned.,1
+rai storia,unclassified,,Not yet independently verified; no scope assigned.,1
+rappresentanza in italia della commissione europea,unclassified,,Not yet independently verified; no scope assigned.,1
+samp news 24,unclassified,,Not yet independently verified; no scope assigned.,1
+sabato sera,regional,https://www.regione.emilia-romagna.it/comunicazione/piano-di-comunicazione/piano_comunicazione_2024_web-1.pdf/@@download/file/piano_comunicazione_2024_WEb%201.pdf,"Regional government 2024 communication plan, printed pp.30–33, identifies this outlet in regional local media maps.",1
+ravennawebtv,unclassified,,Not yet independently verified; no scope assigned.,1
+reggionline,regional,https://www.regione.emilia-romagna.it/comunicazione/piano-di-comunicazione/piano_comunicazione_2024_web-1.pdf/@@download/file/piano_comunicazione_2024_WEb%201.pdf,"Regional government 2024 communication plan, printed pp.30–33, identifies this outlet in regional local media maps.",1
+ruminantia,unclassified,,Not yet independently verified; no scope assigned.,1
+rtm web,unclassified,,Not yet independently verified; no scope assigned.,1
+romatoday,unclassified,,Not yet independently verified; no scope assigned.,1
+regione emilia-romagna energia,unclassified,,"Institutional, party, or official communications source; not coded as independent news outlet under this rule. Identity/scope not independently reviewed here.",1
+report difesa,unclassified,,Not yet independently verified; no scope assigned.,1
+rolling stone italia,unclassified,,Not yet independently verified; no scope assigned.,1
+rivista bc,unclassified,,Not yet independently verified; no scope assigned.,1
+riviera time,unclassified,,Not yet independently verified; no scope assigned.,1
+spettacoli in emilia-romagna,unclassified,,Not yet independently verified; no scope assigned.,1
+sporteimpianti.it,unclassified,,Not yet independently verified; no scope assigned.,1
+strisciarossa,unclassified,,Not yet independently verified; no scope assigned.,1
+piacenzasera,regional,https://www.regione.emilia-romagna.it/comunicazione/piano-di-comunicazione/piano_comunicazione_2024_web-1.pdf/@@download/file/piano_comunicazione_2024_WEb%201.pdf,"Regional government 2024 communication plan, printed pp.30–33, identifies this outlet in regional local media maps.",1
+ti consiglio,unclassified,,Not yet independently verified; no scope assigned.,1
+the walk of fame magazine,unclassified,,Not yet independently verified; no scope assigned.,1
+tgr lombardia,unclassified,,Not yet independently verified; no scope assigned.,1
+partito comunista dei lavoratori,unclassified,,Not yet independently verified; no scope assigned.,1
+ricettasprint,unclassified,,Not yet independently verified; no scope assigned.,1
+tempo italia,unclassified,,Not yet independently verified; no scope assigned.,1
+perdonanza celestiniana,unclassified,,Not yet independently verified; no scope assigned.,1
+perugiatoday,unclassified,,Not yet independently verified; no scope assigned.,1
+tempi,unclassified,,Not yet independently verified; no scope assigned.,1
+picchio news,unclassified,,Not yet independently verified; no scope assigned.,1
+stylepiccoli,unclassified,,Not yet independently verified; no scope assigned.,1
+policy maker,unclassified,,Not yet independently verified; no scope assigned.,1
+prima brescia,unclassified,,Not yet independently verified; no scope assigned.,1
+prima mantova,unclassified,,Not yet independently verified; no scope assigned.,1
+prima pavia,unclassified,,Not yet independently verified; no scope assigned.,1
+teleborsa,unclassified,,Not yet independently verified; no scope assigned.,1
+teleambiente tv,unclassified,,Not yet independently verified; no scope assigned.,1
+provitaefamiglia.it,unclassified,,Not yet independently verified; no scope assigned.,1
+quattroruote,unclassified,,Not yet independently verified; no scope assigned.,1
+teatro naturale,unclassified,,Not yet independently verified; no scope assigned.,1
+terzobinario,unclassified,,Not yet independently verified; no scope assigned.,1
+kodami,unclassified,,Not yet independently verified; no scope assigned.,1
+metro,unclassified,,Not yet independently verified; no scope assigned.,1
+emilia romagna news 24,unclassified,,Not yet independently verified; no scope assigned.,1
+ediltecnico.it - il quotidiano online per professionisti tecnici,unclassified,,Not yet independently verified; no scope assigned.,1
+dueruote,unclassified,,Not yet independently verified; no scope assigned.,1
+dmove,unclassified,,Not yet independently verified; no scope assigned.,1
+dm - distribuzione moderna,unclassified,,Not yet independently verified; no scope assigned.,1
+diocesi di milano,unclassified,,Not yet independently verified; no scope assigned.,1
+dinamopress,unclassified,,Not yet independently verified; no scope assigned.,1
+dica33,unclassified,,Not yet independently verified; no scope assigned.,1
+davidemaggio.it,unclassified,,Not yet independently verified; no scope assigned.,1
+cronache tv,unclassified,,Not yet independently verified; no scope assigned.,1
+corriere roma,unclassified,,Not yet independently verified; no scope assigned.,1
+corriere fiorentino,unclassified,,Not yet independently verified; no scope assigned.,1
+corcom,unclassified,,Not yet independently verified; no scope assigned.,1
+confindustria,unclassified,,Not yet independently verified; no scope assigned.,1
+confcommerciovicenza.info,unclassified,,Not yet independently verified; no scope assigned.,1
+comunica con ama,unclassified,,Not yet independently verified; no scope assigned.,1
+edotto - informazione professionale,unclassified,,Not yet independently verified; no scope assigned.,1
+emilia romagna sociale,unclassified,,Not yet independently verified; no scope assigned.,1
+fondazione openpolis,unclassified,,Not yet independently verified; no scope assigned.,1
+emilia-romagna notizie,unclassified,,Not yet independently verified; no scope assigned.,1
+fondazione giangiacomo feltrinelli,unclassified,,Not yet independently verified; no scope assigned.,1
+focus junior,unclassified,,Not yet independently verified; no scope assigned.,1
+focolare .org,unclassified,,Not yet independently verified; no scope assigned.,1
+firstonline,unclassified,,Not yet independently verified; no scope assigned.,1
+firenzetoday,unclassified,,Not yet independently verified; no scope assigned.,1
+federconsumatori,unclassified,,Not yet independently verified; no scope assigned.,1
+fasi - finanza agevolazioni strategie investimenti,unclassified,,Not yet independently verified; no scope assigned.,1
+fashionmagazine,unclassified,,Not yet independently verified; no scope assigned.,1
+farmacista33,unclassified,,Not yet independently verified; no scope assigned.,1
+f1ingenerale,unclassified,,Not yet independently verified; no scope assigned.,1
+exibart,unclassified,,Not yet independently verified; no scope assigned.,1
+european space agency,unclassified,,Not yet independently verified; no scope assigned.,1
+europatoday,unclassified,,Not yet independently verified; no scope assigned.,1
+euronews italiano,unclassified,https://www.euronews.com/about,International broadcaster Italian-language edition; not Italian national versus subnational outlet.,1
+emirates news agency (wam) (italian),unclassified,,Not yet independently verified; no scope assigned.,1
+comune di ozzano dell'emilia,unclassified,,Not yet independently verified; no scope assigned.,1
+comune di cesena,unclassified,,Not yet independently verified; no scope assigned.,1
+comune di castenaso,unclassified,,Not yet independently verified; no scope assigned.,1
+comozero,unclassified,,Not yet independently verified; no scope assigned.,1
+aostasera,unclassified,,Not yet independently verified; no scope assigned.,1
+ansa english corporate service,unclassified,,Not yet independently verified; no scope assigned.,1
+andrialive,unclassified,,Not yet independently verified; no scope assigned.,1
+anci lombardia,unclassified,,Not yet independently verified; no scope assigned.,1
+ance,unclassified,,Not yet independently verified; no scope assigned.,1
+anas,unclassified,,Not yet independently verified; no scope assigned.,1
+ambienteinforma,unclassified,,Not yet independently verified; no scope assigned.,1
+ambiente sicurezza web,unclassified,,Not yet independently verified; no scope assigned.,1
+alimentando,unclassified,,Not yet independently verified; no scope assigned.,1
+agipronews,unclassified,,Not yet independently verified; no scope assigned.,1
+agenzia askanews,unclassified,,Not yet independently verified; no scope assigned.,1
+adriaeco,unclassified,,Not yet independently verified; no scope assigned.,1
+abruzzoweb.it,unclassified,,Not yet independently verified; no scope assigned.,1
+aboutamazon.it,unclassified,,Not yet independently verified; no scope assigned.,1
+ability channel,unclassified,,Not yet independently verified; no scope assigned.,1
+associazione nazionale alpini,unclassified,,Not yet independently verified; no scope assigned.,1
+atnews,unclassified,,Not yet independently verified; no scope assigned.,1
+auto.it,unclassified,,Not yet independently verified; no scope assigned.,1
+cgil,unclassified,,Not yet independently verified; no scope assigned.,1
+cna ravenna,unclassified,,Not yet independently verified; no scope assigned.,1
+clickmobility.it - mobilità e trasporto pubblico,unclassified,,Not yet independently verified; no scope assigned.,1
+chisiamo.conad.it,unclassified,,Not yet independently verified; no scope assigned.,1
+chietitoday,unclassified,,Not yet independently verified; no scope assigned.,1
+chiesa di bologna,unclassified,,Not yet independently verified; no scope assigned.,1
+chiamamicittà,unclassified,,Not yet independently verified; no scope assigned.,1
+cesvi onlus,unclassified,,Not yet independently verified; no scope assigned.,1
+baritoday,unclassified,,Not yet independently verified; no scope assigned.,1
+cesenanotizie.net,unclassified,,Not yet independently verified; no scope assigned.,1
+centro meteo emilia romagna,unclassified,,Not yet independently verified; no scope assigned.,1
+caritas italiana,unclassified,,Not yet independently verified; no scope assigned.,1
+car carrozzeria,unclassified,,Not yet independently verified; no scope assigned.,1
+bmw group pressclub,unclassified,,Not yet independently verified; no scope assigned.,1
+bergamonews,unclassified,,Not yet independently verified; no scope assigned.,1
+fondazione il fatto quotidiano,unclassified,,Not yet independently verified; no scope assigned.,1
+freedompress,unclassified,,Not yet independently verified; no scope assigned.,1
+meteosvizzera,unclassified,,Not yet independently verified; no scope assigned.,1
+la pressa,regional,https://www.regione.emilia-romagna.it/comunicazione/piano-di-comunicazione/piano_comunicazione_2024_web-1.pdf/@@download/file/piano_comunicazione_2024_WEb%201.pdf,"Regional government 2024 communication plan, printed pp.30–33, identifies this outlet in regional local media maps.",1
+la notizia,unclassified,,Not yet independently verified; no scope assigned.,1
+la casa di c,unclassified,,Not yet independently verified; no scope assigned.,1
+la busa,unclassified,,Not yet independently verified; no scope assigned.,1
+l'huffpost,unclassified,,Not yet independently verified; no scope assigned.,1
+l'eco vicentino,unclassified,,Not yet independently verified; no scope assigned.,1
+l'eco di bergamo,regional,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title among local newspapers.",1
+l'astrolabio,unclassified,,Not yet independently verified; no scope assigned.,1
+key4biz.it,unclassified,,Not yet independently verified; no scope assigned.,1
+italiafruit news,unclassified,,Not yet independently verified; no scope assigned.,1
+irpinia tv,unclassified,,Not yet independently verified; no scope assigned.,1
+ipsoa,unclassified,,Not yet independently verified; no scope assigned.,1
+io donna,unclassified,,Not yet independently verified; no scope assigned.,1
+insurzine,unclassified,,Not yet independently verified; no scope assigned.,1
+"insic, il quotidiano online per i professionisti della sicurezza",unclassified,,Not yet independently verified; no scope assigned.,1
+initalia,unclassified,,Not yet independently verified; no scope assigned.,1
+la nuova provincia - asti,unclassified,,Not yet independently verified; no scope assigned.,1
+la provincia di cremona e crema,unclassified,,Not yet independently verified; no scope assigned.,1
+friends & partners,unclassified,,Not yet independently verified; no scope assigned.,1
+la sentinella del canavese,unclassified,,Not yet independently verified; no scope assigned.,1
+mediaset infinity,unclassified,,Not yet independently verified; no scope assigned.,1
+mbnews,unclassified,,Not yet independently verified; no scope assigned.,1
+marida caterini,unclassified,,Not yet independently verified; no scope assigned.,1
+livornotoday,unclassified,,Not yet independently verified; no scope assigned.,1
+live comune di venezia,unclassified,,Not yet independently verified; no scope assigned.,1
+liguria oggi,unclassified,,Not yet independently verified; no scope assigned.,1
+libertas san marino,unclassified,,Not yet independently verified; no scope assigned.,1
+libero tv,unclassified,,Not yet independently verified; no scope assigned.,1
+"leggioggi.it - tutto su fisco, welfare, pensioni, lavoro e concorsi",unclassified,,Not yet independently verified; no scope assigned.,1
+legambiente emilia-romagna,unclassified,,Not yet independently verified; no scope assigned.,1
+lecceprima,unclassified,,Not yet independently verified; no scope assigned.,1
+lavialibera,unclassified,,Not yet independently verified; no scope assigned.,1
+lapam,unclassified,,Not yet independently verified; no scope assigned.,1
+la voce di rovigo,unclassified,,Not yet independently verified; no scope assigned.,1
+la tribuna di treviso,unclassified,,Not yet independently verified; no scope assigned.,1
+informatore zootecnico,unclassified,,Not yet independently verified; no scope assigned.,1
+informatore coop.fi,unclassified,,Not yet independently verified; no scope assigned.,1
+informafamiglie,unclassified,,Not yet independently verified; no scope assigned.,1
+infobuildenergia,unclassified,,Not yet independently verified; no scope assigned.,1
+guidaviaggi,unclassified,,Not yet independently verified; no scope assigned.,1
+gruppo intesa sanpaolo,unclassified,,Not yet independently verified; no scope assigned.,1
+governo,unclassified,,Not yet independently verified; no scope assigned.,1
+gonews,unclassified,,Not yet independently verified; no scope assigned.,1
+golfando,unclassified,,Not yet independently verified; no scope assigned.,1
+globalist,unclassified,,Not yet independently verified; no scope assigned.,1
+giornale di brescia,regional,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title among local newspapers.",1
+gioconews.it,unclassified,,Not yet independently verified; no scope assigned.,1
+gea,unclassified,,Not yet independently verified; no scope assigned.,1
+gdoweek,unclassified,,Not yet independently verified; no scope assigned.,1
+gazzetta matin,unclassified,,Not yet independently verified; no scope assigned.,1
+gazzetta di parma,regional,https://www.regione.emilia-romagna.it/comunicazione/piano-di-comunicazione/piano_comunicazione_2024_web-1.pdf/@@download/file/piano_comunicazione_2024_WEb%201.pdf,"Regional government 2024 communication plan, printed pp.30–33, identifies this outlet in regional local media maps.",1
+gambero rosso,unclassified,,Not yet independently verified; no scope assigned.,1
+gagarin magazine,unclassified,,Not yet independently verified; no scope assigned.,1
+fruitbook magazine,unclassified,,Not yet independently verified; no scope assigned.,1
+ifood,unclassified,,Not yet independently verified; no scope assigned.,1
+il bo live - università di padova,unclassified,,Not yet independently verified; no scope assigned.,1
+il capoluogo,unclassified,,Not yet independently verified; no scope assigned.,1
+il sussidiario.net,unclassified,,Not yet independently verified; no scope assigned.,1
+infoaut,unclassified,,Not yet independently verified; no scope assigned.,1
+info motori,unclassified,,Not yet independently verified; no scope assigned.,1
+in terris,unclassified,,Not yet independently verified; no scope assigned.,1
+imola oggi,unclassified,,Not yet independently verified; no scope assigned.,1
+immobiliare.it,unclassified,,Not yet independently verified; no scope assigned.,1
+ilpiacenza,regional,https://www.engage.it/media-industry/citynews-raggiunge-quota-53-testate-territoriali-con-ferraratoday.aspx,2022 industry report quoting Citynews CEO identifies separate city editions in Emilia-Romagna.,1
+il quotidiano italiano - bari,unclassified,,Not yet independently verified; no scope assigned.,1
+il cittadino,unclassified,,Not yet independently verified; no scope assigned.,1
+il quotidiano del lazio,unclassified,,Not yet independently verified; no scope assigned.,1
+il popolo,unclassified,,Not yet independently verified; no scope assigned.,1
+il messaggero veneto,regional,https://www.agcom.it/sites/default/files/documenti/osservatorio/AGCOM_Osservatorio%20n.3-2024.pdf#page=24,"AGCOM 2024 section 2.8, printed p.22, explicitly lists corresponding title among local newspapers.",1
+il giornale d'italia,unclassified,,Not yet independently verified; no scope assigned.,1
+il dubbio,unclassified,,Not yet independently verified; no scope assigned.,1
+il cittadino di monza e brianza,unclassified,,Not yet independently verified; no scope assigned.,1
+zeroventiquattro.it,unclassified,,Not yet independently verified; no scope assigned.,1
