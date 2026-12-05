@@ -1,6 +1,8 @@
 """This script contains code for preparing the lexis-nexis data downloaded from the database."""
 
 # %%
+import argparse
+import datetime
 import os
 import re
 import pandas as pd
@@ -104,18 +106,19 @@ def docx_to_txt(folder_path):
 def extract_article_data(filepath):
     filename = os.path.basename(filepath)
 
+    with open(filepath, "r", encoding="utf-8") as file:
+        return extract_legacy_lines(file, filename)
+
+
+def extract_legacy_lines(raw_lines, filename):
     # Regex to detect Italian style dates like:
     # "19 Settembre 2024 Giovedì"
     italian_date_pattern = re.compile(
         r"^\d{1,2}\s+[A-Za-zÀ-ÿ]+\s+\d{4}(?:\s+[A-Za-zÀ-ÿ]+)?$"
     )
 
-    # Read file
-    with open(filepath, "r", encoding="utf-8") as file:
-        lines = file.readlines()
-
     # Remove blank lines
-    lines = [line.strip() for line in lines if line.strip()]
+    lines = [line.strip() for line in raw_lines if line.strip()]
 
     # Initialize fields
     title = publisher = section = length = byline = highlight = None
@@ -201,38 +204,239 @@ def extract_article_data(filepath):
 
 
 
-# %%
-ROOT = Path(__file__).resolve().parent.parent 
-folder_path = ROOT / "data/lexis_nexis"
-# %%
-# Set the folder path containing .docx files
-# docx_to_txt(folder_path)
+ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_FOLDER = ROOT / "data/lexis_nexis/new_data"
+LEGACY_OUTPUT = "ln_articles_new.csv.gz"
+CORRECTED_OUTPUT = "ln_articles_corrected.csv.gz"
+LEGACY_COLUMNS = [
+    "filename", "Title", "Publisher", "Section", "Word Count", "Byline",
+    "Highlight", "Body", "Load Date",
+]
+CORRECTED_COLUMNS = LEGACY_COLUMNS + [
+    "Load Date Raw", "Load Date Status", "Publication Date Candidate",
+    "Publication Date Raw", "Publication Date Status",
+]
+AUDIT_COLUMNS = [
+    "filename", "outcome", "issues", "error", "legacy_date_raw",
+    "load_date_raw", "load_date_status", "publication_date_raw",
+    "publication_date_status", "legacy_outcome", "comparison",
+]
 
-# %%
-# Initialize a list to collect article data
-data = []
+MONTHS_EN = {
+    name.lower(): number for number, name in enumerate(
+        ("January", "February", "March", "April", "May", "June", "July",
+         "August", "September", "October", "November", "December"), 1
+    )
+}
+HEADER_DATE = re.compile(
+    r"^(?:\d{1,2}\s+[A-Za-zÀ-ÿ]+\s+\d{4}"
+    r"|[A-Za-z]+\s+\d{1,2},?\s+\d{4}"
+    r"|\d{1,2}[/-]\d{1,2}[/-]\d{4}|\d{4}-\d{2}-\d{2})"
+    r"(?:\s+[A-Za-zÀ-ÿ]+)?(?:\s+\d{1,2}:\d{2}\s*(?:AM|PM)?"
+    r"(?:\s+[A-Za-z]+)?)?$", re.IGNORECASE
+)
+DATE_SUFFIX = re.compile(
+    r"\s+(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)"
+    r"(?:\s+\d{1,2}:\d{2}\s*(?:AM|PM)?(?:\s+[A-Za-z]+)?)?$",
+    re.IGNORECASE,
+)
 
-# Loop over all text files in the directory
-for filename in os.listdir(folder_path):
-    filepath = os.path.join(folder_path, filename)
-    if filename.endswith(".txt"):
+
+def parse_checked_date(raw):
+    """Parse only recognized, unambiguous date formats."""
+    if not raw:
+        return pd.NaT, "missing"
+    value = DATE_SUFFIX.sub("", clean_lexis_date(raw)).strip()
+    try:
+        if match := re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", value):
+            year, month, day = map(int, match.groups())
+        elif match := re.fullmatch(r"(\d{1,2})[/-](\d{1,2})[/-](\d{4})", value):
+            first, second, year = map(int, match.groups())
+            if first <= 12 and second <= 12 and first != second:
+                return pd.NaT, "ambiguous"
+            day, month = (second, first) if second > 12 else (first, second)
+        elif match := re.fullmatch(r"(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})", value):
+            day, month_name, year = match.groups()
+            day, year = int(day), int(year)
+            month = MONTHS_EN.get(month_name.lower())
+        elif match := re.fullmatch(r"([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})", value):
+            month_name, day, year = match.groups()
+            day, year = int(day), int(year)
+            month = MONTHS_EN.get(month_name.lower())
+        else:
+            return pd.NaT, "unsupported"
+        if month is None:
+            return pd.NaT, "unsupported"
+        return pd.Timestamp(datetime.date(year, month, day)), "parsed"
+    except (ValueError, OverflowError):
+        return pd.NaT, "invalid"
+
+
+def select_date(candidates):
+    if not candidates:
+        return None, pd.NaT, "missing"
+    if len(candidates) > 1:
+        return " | ".join(candidates), pd.NaT, "multiple"
+    value, status = parse_checked_date(candidates[0])
+    return candidates[0], value, status
+
+
+def extract_corrected_lines(raw_lines, filename):
+    """Extract observed header and footer structures without guessing body boundaries."""
+    lines = [line.strip() for line in raw_lines if line.strip()]
+    title = lines[0] if lines else None
+    publisher = lines[1] if len(lines) > 1 else None
+    header_start = 2
+    if publisher == "WebNews - Italian" and len(lines) > 2:
+        publisher = lines[2]
+        header_start = 3
+
+    body_index = next((i for i in range(header_start, len(lines))
+                       if lines[i] == "Body"), len(lines))
+    header = lines[header_start:body_index]
+    body_lines = lines[body_index + 1:] if body_index < len(lines) else []
+    load_dates = []
+    if body_lines and body_lines[-1] == "End of Document":
+        body_lines.pop()
+        if body_lines and body_lines[-1].startswith("Load-Date:"):
+            load_dates.append(body_lines.pop().split(":", 1)[1].strip())
+
+    metadata = {"Section": None, "Word Count": None, "Byline": None, "Highlight": None}
+    publication_dates = []
+    patterns = (
+        ("Section", re.compile(r"^Section:\s*(.*)")),
+        ("Word Count", re.compile(r"^Length:\s*(\d+)\s*words")),
+        ("Byline", re.compile(r"^Byline:\s*(.*)")),
+        ("Highlight", re.compile(r"^Highlight:\s*(.*)")),
+    )
+    for line in header:
+        if line.startswith("Load-Date:"):
+            load_dates.append(line.split(":", 1)[1].strip())
+        elif HEADER_DATE.fullmatch(line):
+            publication_dates.append(line)
+        else:
+            for name, pattern in patterns:
+                if match := pattern.match(line):
+                    metadata[name] = match.group(1)
+                    break
+
+    load_raw, load_date, load_status = select_date(load_dates)
+    publication_raw, publication_date, publication_status = select_date(publication_dates)
+    return {
+        "filename": filename, "Title": title, "Publisher": publisher,
+        **metadata, "Body": " ".join(body_lines).strip() or None,
+        "Load Date": load_date, "Load Date Raw": load_raw,
+        "Load Date Status": load_status,
+        "Publication Date Candidate": publication_date,
+        "Publication Date Raw": publication_raw,
+        "Publication Date Status": publication_status,
+    }
+
+
+def process_folder(folder_path, mode, audit_path=None):
+    """Build the selected dataframe and, optionally, one audit row per input."""
+    data = []
+    audit = []
+    filenames = [name for name in os.listdir(folder_path) if name.endswith(".txt")]
+    if not filenames:
+        raise ValueError(f"No .txt files found in '{folder_path}'.")
+
+    for filename in filenames:
         try:
-            article_data = extract_article_data(filepath)
-            data.append(article_data)
-        except Exception as e:
-            print(f"Error processing file {filename}: {e}")
-# %% Create DataFrame from extracted data
-df = pd.DataFrame(data)
+            with open(folder_path / filename, "r", encoding="utf-8") as file:
+                lines = file.readlines()
+        except (OSError, UnicodeError) as error:
+            print(f"Error processing file {filename}: {error}")
+            audit.append({"filename": filename, "outcome": "failed", "error": str(error)})
+            continue
 
-#%% Parse and clean Load Date
+        legacy = extract_legacy_lines(lines, filename) if mode == "legacy" or audit_path else None
+        corrected = extract_corrected_lines(lines, filename) if mode == "corrected" or audit_path else None
+        issues = []
+        legacy_date = robust_parse_date(legacy["Load Date Clean"]) if legacy else pd.NaT
+        if mode == "legacy":
+            included = pd.notna(legacy_date)
+            if included:
+                data.append({**{key: legacy[key] for key in LEGACY_COLUMNS[:-1]},
+                             "Load Date": legacy_date})
+            else:
+                issues.append("legacy_missing_or_invalid_date")
+            body = legacy["Body"]
+        else:
+            included = True
+            data.append(corrected)
+            body = corrected["Body"]
+        if not body:
+            issues.append("missing_body")
+        selected = legacy if mode == "legacy" else corrected
+        for field in ("Title", "Publisher"):
+            if not selected[field]:
+                issues.append(f"missing_{field.lower()}")
+        if corrected:
+            for label, key in (("load_date", "Load Date Status"),
+                               ("publication_date", "Publication Date Status")):
+                if corrected[key] != "parsed":
+                    issues.append(f"{label}_{corrected[key]}")
+        if audit_path:
+            comparison = []
+            for field in ("Title", "Publisher", "Body"):
+                if legacy[field] != corrected[field]:
+                    comparison.append(f"{field.lower()}_changed")
+            corrected_date = corrected["Load Date"]
+            if (pd.isna(legacy_date) != pd.isna(corrected_date)
+                    or (pd.notna(legacy_date) and pd.notna(corrected_date)
+                        and legacy_date != corrected_date)):
+                comparison.append("load_date_changed")
+            audit.append({
+                "filename": filename, "outcome": "included" if included else "excluded",
+                "issues": ";".join(issues),
+                "legacy_date_raw": legacy["Load Date Raw"],
+                "load_date_raw": corrected["Load Date Raw"],
+                "load_date_status": corrected["Load Date Status"],
+                "publication_date_raw": corrected["Publication Date Raw"],
+                "publication_date_status": corrected["Publication Date Status"],
+                "legacy_outcome": "included" if pd.notna(legacy_date) else "excluded",
+                "comparison": ";".join(comparison),
+            })
 
-df["date"] = df["Load Date Clean"].apply(robust_parse_date)
+    if audit_path:
+        pd.DataFrame(audit, columns=AUDIT_COLUMNS).to_csv(audit_path, index=False)
+        print(f"Audit: {len(filenames)} input files, {len(data)} included, "
+              f"{sum(row['outcome'] == 'excluded' for row in audit)} excluded, "
+              f"{sum(row['outcome'] == 'failed' for row in audit)} failed.")
+    columns = LEGACY_COLUMNS if mode == "legacy" else CORRECTED_COLUMNS
+    return pd.DataFrame(data, columns=columns)
 
-#%%
-df = df[df.date.notna()].drop(columns=['Load Date Raw', 'Load Date Clean']).rename(columns={'date':'Load Date'})
 
-# %%
-# Optionally save to CSV
-df.to_csv(f"{folder_path}/ln_articles.csv.gz", index=False, compression="gzip")
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Convert LexisNexis text exports to a CSV.")
+    parser.add_argument("--input-dir", type=Path, default=DEFAULT_FOLDER)
+    parser.add_argument("--mode", choices=("legacy", "corrected"), default="legacy")
+    parser.add_argument("--output", type=Path, help="Output gzip CSV path.")
+    parser.add_argument("--audit", type=Path, help="Optional per-file audit CSV path.")
+    args = parser.parse_args(argv)
 
-# %%
+    folder_path = args.input_dir
+    output = args.output or folder_path / (LEGACY_OUTPUT if args.mode == "legacy" else CORRECTED_OUTPUT)
+    if args.mode == "corrected" and output.resolve() == (folder_path / LEGACY_OUTPUT).resolve():
+        parser.error("Corrected output must not overwrite the legacy output.")
+    if args.audit and args.audit.resolve() == output.resolve():
+        parser.error("Audit and output paths must be different.")
+    if args.audit and args.audit.resolve() == (folder_path / LEGACY_OUTPUT).resolve():
+        parser.error("Audit must not overwrite the legacy output.")
+    if folder_path.exists():
+        sources = {path.resolve() for path in folder_path.iterdir()
+                   if path.is_file() and path.suffix.lower() in (".txt", ".docx")}
+        if any(path and path.resolve() in sources for path in (output, args.audit)):
+            parser.error("Output and audit paths must not overwrite source files.")
+    for path in (output, args.audit):
+        if path and path.parent.resolve() == folder_path.resolve() and path.suffix == ".txt":
+            parser.error("Output and audit paths must not overwrite input text files.")
+    os.makedirs(folder_path, exist_ok=True)
+    df = process_folder(folder_path, args.mode, args.audit)
+    df.to_csv(output, index=False, compression="gzip")
+    print(f"Wrote {len(df)} records to '{output}'.")
+
+
+if __name__ == "__main__":
+    main()

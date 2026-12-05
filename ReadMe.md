@@ -46,6 +46,7 @@ pynpf
   Note that `data` and `models` folders is not uploaded in the git repo.
 ```
 
+
 ## Key Findings
 - Media emphasized immediate impacts and institutional responses.
 - Residents, particularly from floods affected commmunes more frequently attributed floods to climate change.
